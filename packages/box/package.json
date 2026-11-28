@@ -4,7 +4,7 @@
   "description": "The Box API bindings for the hfs library.",
   "type": "module",
   "types": "dist/index.d.ts",
-  "main": "dist/index.js",
+  "main": "src/index.js",
   "exports": {
     "import": {
       "types": "./dist/index.d.ts",
