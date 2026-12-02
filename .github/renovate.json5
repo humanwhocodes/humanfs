@@ -4,6 +4,7 @@
 	extends: [
 		// 'config:base' is deprecated in favor of 'config:recommended'
 		"config:recommended",
+		"github>humanwhocodes/.github:renovate-automerge",
 		// automatically rebase onto main branch
 		":rebaseStalePrs",
 		// groups all ESLint-related dependency upgrades into a single PR
@@ -17,13 +18,8 @@
 			matchDepTypes: ["dependencies"],
 			minimumReleaseAge: "30 days",
 		},
-		{
-			matchDatasources: ["npm"],
-			matchDepTypes: ["devDependencies"],
-			enabled: false,
-		},
-		// exception to the rule above: the browser test stack pins its own browser
-		// binaries, so leaving it unattended means testing against stale browsers
+		// the browser test stack pins its own browser binaries, so group its
+		// updates and use a shorter release age to avoid testing stale browsers
 		{
 			matchDatasources: ["npm"],
 			matchDepTypes: ["devDependencies"],
