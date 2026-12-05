@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.18.1](https://github.com/humanwhocodes/humanfs/compare/deno-v0.18.0...deno-v0.18.1) (2026-12-05)
+
+
+### Bug Fixes
+
+* point main at the exports entry files ([#175](https://github.com/humanwhocodes/humanfs/issues/175)) ([36c5e6c](https://github.com/humanwhocodes/humanfs/commit/36c5e6c2b842d9044c554be0585650ce19afe4f9))
+
 ## [0.18.0](https://github.com/humanwhocodes/humanfs/compare/deno-v0.17.1...deno-v0.18.0) (2026-09-10)
 
 

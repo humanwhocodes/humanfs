@@ -1,6 +1,6 @@
 {
   "name": "@humanfs/core",
-  "version": "0.20.0",
+  "version": "0.20.1",
   "exports": "./src/index.js",
   "publish": {
     "exclude": [
