@@ -6,6 +6,22 @@
   * dependencies
     * @humanfs/core bumped from ^0.14.0 to ^0.15.0
 
+## [0.17.1](https://github.com/humanwhocodes/humanfs/compare/node-v0.17.0...node-v0.17.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* point main at the exports entry files ([#175](https://github.com/humanwhocodes/humanfs/issues/175)) ([36c5e6c](https://github.com/humanwhocodes/humanfs/commit/36c5e6c2b842d9044c554be0585650ce19afe4f9))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @humanfs/core bumped from ^0.20.0 to ^0.20.1
+  * devDependencies
+    * @humanfs/test bumped from ^0.16.0 to ^0.16.1
+
 ## [0.17.0](https://github.com/humanwhocodes/humanfs/compare/node-v0.16.8...node-v0.17.0) (2026-09-10)
 
 

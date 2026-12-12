@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.16.1](https://github.com/humanwhocodes/humanfs/compare/test-v0.16.0...test-v0.16.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* point main at the exports entry files ([#175](https://github.com/humanwhocodes/humanfs/issues/175)) ([36c5e6c](https://github.com/humanwhocodes/humanfs/commit/36c5e6c2b842d9044c554be0585650ce19afe4f9))
+
 ## [0.16.0](https://github.com/humanwhocodes/humanfs/compare/test-v0.15.0...test-v0.16.0) (2026-09-10)
 
 
