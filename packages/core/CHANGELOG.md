@@ -6,6 +6,13 @@
   * devDependencies
     * fsx-types bumped from ^0.0.2 to ^0.0.3
 
+## [0.20.1](https://github.com/humanwhocodes/humanfs/compare/core-v0.20.0...core-v0.20.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* point main at the exports entry files ([#175](https://github.com/humanwhocodes/humanfs/issues/175)) ([36c5e6c](https://github.com/humanwhocodes/humanfs/commit/36c5e6c2b842d9044c554be0585650ce19afe4f9))
+
 ## [0.20.0](https://github.com/humanwhocodes/humanfs/compare/core-v0.19.2...core-v0.20.0) (2026-09-10)
 
 

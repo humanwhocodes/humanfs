@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.15.1](https://github.com/humanwhocodes/humanfs/compare/web-v0.15.0...web-v0.15.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* point main at the exports entry files ([#175](https://github.com/humanwhocodes/humanfs/issues/175)) ([36c5e6c](https://github.com/humanwhocodes/humanfs/commit/36c5e6c2b842d9044c554be0585650ce19afe4f9))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @humanfs/core bumped from ^0.20.0 to ^0.20.1
+  * devDependencies
+    * @humanfs/test bumped from ^0.16.0 to ^0.16.1
+
 ## [0.15.0](https://github.com/humanwhocodes/humanfs/compare/web-v0.14.2...web-v0.15.0) (2026-09-10)
 
 
