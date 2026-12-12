@@ -37,6 +37,6 @@
     "node": ">=24.0.0"
   },
   "devDependencies": {
-    "typescript": "^5.2.2"
+    "typescript": "^7.0.0"
   }
 }
