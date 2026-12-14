@@ -46,7 +46,7 @@
     "@humanfs/memory": "^0.20.0",
     "@humanfs/test": "^0.16.0",
     "@humanwhocodes/object-store": "^0.2.0",
-    "@types/node": "^24.0.0",
+    "@types/node": "^26.0.0",
     "mocha": "^12.0.0",
     "msw": "^2.3.0",
     "sinon": "^22.0.0",
